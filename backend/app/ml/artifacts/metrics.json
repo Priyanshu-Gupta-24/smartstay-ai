@@ -1,0 +1,49 @@
+{
+  "random_forest": {
+    "rmse": 698.429398911557,
+    "mae": 432.96492588440435,
+    "r2": 0.9145456145695314,
+    "top_features": {
+      "base_price": 0.7609810802977769,
+      "occupancy_rate": 0.061382993722774885,
+      "month_12": 0.035691905652553514,
+      "local_event_score": 0.029128817909362156,
+      "month_1": 0.01568598800293102
+    }
+  },
+  "xgboost": {
+    "rmse": 414.33760092737094,
+    "mae": 220.85214956970216,
+    "r2": 0.969925527006565,
+    "top_features": {
+      "base_price": 0.30236130952835083,
+      "month_12": 0.09490957111120224,
+      "month_1": 0.06318382173776627,
+      "month_8": 0.06195659190416336,
+      "competitor_price": 0.05916975811123848
+    }
+  },
+  "best_model": "xgboost",
+  "feature_columns": [
+    "occupancy_rate",
+    "month_1",
+    "month_2",
+    "month_3",
+    "month_4",
+    "month_5",
+    "month_6",
+    "month_7",
+    "month_8",
+    "month_9",
+    "month_10",
+    "month_11",
+    "month_12",
+    "is_weekend",
+    "is_holiday",
+    "local_event_score",
+    "competitor_price",
+    "base_price",
+    "duration_of_stay",
+    "num_guests"
+  ]
+}

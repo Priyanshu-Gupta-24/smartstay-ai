@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+
+  --color-ink: #11161f;
+  --color-surface: #182030;
+  --color-surface-raised: #1f2a3d;
+  --color-hairline: #2a3548;
+  --color-hairline-bright: #3a4760;
+
+  --color-brass: #c99348;
+  --color-brass-bright: #e8b463;
+  --color-text-primary: #edeff3;
+  --color-text-muted: #8a93a8;
+  --color-text-faint: #5e6678;
+
+  --color-positive: #5fae82;
+  --color-negative: #d97757;
+}
+
+html,
+body {
+  background-color: var(--color-ink);
+  color: var(--color-text-primary);
+  font-family: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: var(--color-brass);
+  color: var(--color-ink);
+}
+
+.tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion respected */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brass-bright);
+  outline-offset: 2px;
+}
